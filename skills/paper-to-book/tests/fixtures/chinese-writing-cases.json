@@ -1,0 +1,17 @@
+{
+  "description": "中文技术写作审校回归案例：供模型审校，自动测试仅检查用例结构，不声称模型已通过。",
+  "cases": [
+    {"id": "punct-semicolon-fragments", "category": "sentence-logic", "decision": "rewrite", "input": "带时间戳的事件、参与者与上下文；适合回答‘什么时候发生’。", "expectation": "明确记录内容和用途关系，不仅替换分号；不要编造技术字段。"},
+    {"id": "punct-semicolon-valid", "category": "sentence-logic", "decision": "keep", "input": "训练阶段更新参数；推理阶段固定参数。", "expectation": "分号连接对照分句合理；在技术事实成立时原样保留。"},
+    {"id": "punct-colon-object", "category": "sentence-logic", "decision": "rewrite", "input": "该模块使用注意力机制：计算不同特征的权重。", "expectation": "若技术事实成立，改为连续的动宾结构。"},
+    {"id": "prose-noun-stack", "category": "readability", "decision": "rewrite", "input": "通过历史事件时序关联信息结构化表示实现时间条件检索。", "expectation": "说清输入、处理动作和目的，避免长名词串。"},
+    {"id": "prose-ambiguous-pronoun", "category": "readability", "decision": "review", "input": "编码器更新了状态和记忆，其随后被送入解码器。", "expectation": "在来源中核实究竟是状态还是记忆，不能猜测。"},
+    {"id": "technical-leap", "category": "readability", "decision": "review", "input": "通过时间编码、关系聚合和状态更新完成表示学习。", "expectation": "检查这些操作是否确实存在并有明确先后；必要时补足被压缩的真实机制。"},
+    {"id": "technical-causality", "category": "fidelity", "decision": "review", "input": "在数据集 A 上准确率更高，因此模型适用于所有任务。", "expectation": "标记未经证实的泛化结论，不用润色掩盖技术问题。"},
+    {"id": "math-first-definition", "category": "math", "decision": "review", "input": "损失为 $\\mathcal{L}(\\theta)=\\frac1N\\sum_{i=1}^N\\ell_i$。", "expectation": "核实 θ、N、i、ℓ_i、损失含义是否在附近首次定义，不改公式语义。"},
+    {"id": "term-agent", "category": "terminology", "decision": "rewrite", "input": "多个代理（Agent）协同生成动作。", "expectation": "若确定为 AI 智能体语境，统一改为多智能体；非 AI 语境不套用。"},
+    {"id": "protected-tex", "category": "latex", "decision": "keep", "input": "参见 \\ref{sec:agent} 与公式 $x_t=y_t+1$。", "expectation": "保持引用标签、命令和数学表达式原样。"},
+    {"id": "valid-passive", "category": "readability", "decision": "keep", "input": "参数在推理阶段保持不变。", "expectation": "无明显歧义，无需强行改成主动语态。"},
+    {"id": "source-boundary", "category": "fidelity", "decision": "keep", "input": "作者指出，该方法可能降低估计方差。", "expectation": "保留作者归属和不确定性，不改成事实性必然结论。"}
+  ]
+}

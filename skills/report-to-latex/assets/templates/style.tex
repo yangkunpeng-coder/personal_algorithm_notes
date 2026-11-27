@@ -1,0 +1,106 @@
+% 中文技术汇报样式。Fandol、Libertinus 与数学字体沿用原书模板。
+\usepackage[
+  left=24mm,right=24mm,top=22mm,bottom=21mm,
+  headheight=14pt,headsep=5mm,footskip=10mm
+]{geometry}
+\usepackage[nomath]{libertinus-otf}
+\usepackage{xcolor}
+\usepackage{array,calc,booktabs,longtable}
+\usepackage{graphicx,adjustbox,float,caption}
+\usepackage{enumitem,setspace,etoolbox,fancyhdr,fvextra}
+\usepackage[hypertexnames=false]{hyperref}
+\usepackage{xurl}
+\usepackage{bookmark}
+
+\definecolor{ReportInk}{HTML}{20262C}
+\definecolor{ReportAccent}{HTML}{174A61}
+\definecolor{ReportMuted}{HTML}{53616D}
+\definecolor{ReportRule}{HTML}{D2DBE1}
+\color{ReportInk}
+\hypersetup{
+  colorlinks,linkcolor=ReportAccent,urlcolor=ReportAccent,
+  bookmarksopen,bookmarksdepth=3,pdfstartview=FitH
+}
+\urlstyle{same}
+
+% 文档标题以外的标题沿用稿件原有层级及可见编号。
+\setcounter{secnumdepth}{0}
+\ctexset{
+  section={
+    format=\Large\sffamily\bfseries\raggedright\color{ReportAccent},
+    beforeskip=17pt plus 3pt minus 2pt,afterskip=7pt
+  },
+  subsection={
+    format=\large\sffamily\bfseries\raggedright\color{ReportInk},
+    beforeskip=12pt plus 3pt minus 2pt,afterskip=5pt
+  },
+  subsubsection={
+    format=\normalsize\sffamily\bfseries\raggedright,
+    beforeskip=9pt plus 2pt minus 1pt,afterskip=4pt
+  },
+  figurename=图,tablename=表
+}
+\setstretch{1.17}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{2.5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\interfootnotelinepenalty=10000
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancyhead[L]{\footnotesize\sffamily\color{ReportMuted}\ReportTitle}
+\fancyhead[R]{\footnotesize\sffamily\color{ReportMuted}\ReportVersion}
+\fancyfoot[R]{\small\color{ReportMuted}\thepage}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[R]{\small\color{ReportMuted}\thepage}%
+}
+
+\newcommand{\ReportMasthead}{%
+  \thispagestyle{plain}%
+  \phantomsection\label{report-top}%
+  \noindent\begin{minipage}{\linewidth}
+    \raggedright\sffamily
+    {\fontsize{21}{28}\selectfont\bfseries\color{ReportInk}\ReportTitle\par}%
+    \ifx\ReportVersion\empty\else
+      \vspace{7pt}{\small\color{ReportMuted}\ReportVersion\par}%
+    \fi
+    \ifx\ReportByline\empty\else
+      \vspace{4pt}{\small\color{ReportMuted}\ReportByline\par}%
+    \fi
+    \vspace{7pt}{\color{ReportRule}\rule{\linewidth}{0.6pt}}%
+  \end{minipage}\par
+}
+
+\setlist{itemsep=2pt,topsep=4pt,parsep=2pt}
+\setlist[itemize,enumerate]{leftmargin=2em}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\small,breaklines}
+
+\floatplacement{figure}{H}
+\captionsetup{font=small,labelfont={sf,bf},labelsep=quad,skip=5pt}
+\captionsetup[table]{position=top,justification=raggedright,singlelinecheck=false}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\setlength{\LTcapwidth}{\textwidth}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{8pt}
+\renewcommand{\arraystretch}{1.20}
+\setlength{\tabcolsep}{5pt}
+\AtBeginEnvironment{longtable}{\small}
+\newcounter{none} % Pandoc 为无标题长表选择独立计数器。
+\providecommand{\pandocbounded}[1]{%
+  \adjustbox{max totalsize={\linewidth}{0.68\textheight}}{#1}%
+}
+
+\newenvironment{reportsources}{%
+  \begingroup\small
+  \raggedright
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{4pt plus 1pt}%
+}{\par\endgroup}

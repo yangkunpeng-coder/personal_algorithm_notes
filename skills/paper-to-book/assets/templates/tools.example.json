@@ -1,0 +1,10 @@
+{
+  "python": "auto",
+  "xelatex": "auto",
+  "latexmk": "auto",
+  "bibtex": "auto",
+  "biber": "auto",
+  "pdftoppm": "auto",
+  "pdfinfo": "auto",
+  "kpsewhich": "auto"
+}

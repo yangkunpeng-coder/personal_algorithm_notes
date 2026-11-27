@@ -1,0 +1,19 @@
+% 仅用于无法在一页容纳的实验设置表格；支持跨页并重复表头。
+% 不得再包入 table 环境；每个实验使用唯一 tab: 标签。
+\begin{longtable}{@{}p{0.17\textwidth}p{0.25\textwidth}p{0.48\textwidth}@{}}
+\caption{【实验名称】的实验设置}\label{tab:【实验唯一标识】}\\
+\toprule
+类别 & 名称 & 说明 \\
+\midrule
+\endfirsthead
+\toprule
+类别 & 名称 & 说明 \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+测试数据 & 【数据集】 & 【规模、任务及特点】 \\
+测试方法 & 【方法】 & 【验证目标、流程及条件】 \\
+评价指标 & 【指标】 & 【定义及衡量内容】 \\
+对比基线 & 【基线】 & 【方法及对比目的】 \\
+\end{longtable}

@@ -1,0 +1,16 @@
+{
+  "description": "原论文论证链、技术书籍叙述视角与素材筛选的示例。结构测试不等于模型写作评估。",
+  "cases": [
+    {"id": "paper-as-subject", "category": "voice", "decision": "rewrite", "input": "论文首先计算特征。论文随后融合特征。论文最后生成预测。", "expectation": "以论文可核实的模型或模块为主语，描述真实计算链；不能凭空补造模块。"},
+    {"id": "paper-attribution", "category": "voice", "decision": "keep", "input": "原论文报告，该模型在所述任务中使用共享权重。", "expectation": "来源归属承担实际证据作用，不能一律删掉“论文”。"},
+    {"id": "false-contrast", "category": "contrast", "decision": "rewrite", "input": "该模块不是简单地拼接表示，而是使用了先进的注意力机制。", "expectation": "若原论文未对照拼接，不构造假对比；直接解释已核实的计算。"},
+    {"id": "true-negative", "category": "contrast", "decision": "keep", "input": "该目标预测的是速度场，而不是噪声。", "expectation": "若来源明确区分这两个训练目标，保留真实技术否定。"},
+    {"id": "missing-motivation", "category": "argument", "decision": "review", "input": "为了消除梯度消失问题，作者使用共享嵌入。", "expectation": "核查原论文是否声称这一动机，缺证据不能为了流畅而补造。"},
+    {"id": "disconnected-carriers", "category": "argument", "decision": "review", "input": "如图所示存在三种模块。算法给出更新流程。损失由公式定义。", "expectation": "根据论文来源补足必要的模块关系、数据流、公式与算法映射，不逐项复述素材。"},
+    {"id": "valid-core-figure", "category": "selection", "decision": "keep", "input": "已确认的论文架构图展示核心数据流且正文紧邻图引用解释非显然依赖。", "expectation": "保留有解释价值、可追溯且被引用的核心 Figure。"},
+    {"id": "duplicate-figure", "category": "selection", "decision": "omit", "input": "第二张图只重复已经由核心架构图表达的相同连接。", "expectation": "不因原论文包含第二张图而强行入书。"},
+    {"id": "unreferenced-algorithm", "category": "selection", "decision": "review", "input": "工作记录选中了 Algorithm 1，但书稿只有“参见论文 Algorithm 1”的文字。", "expectation": "实际插入已选正式算法，完成标签、正文交叉引用与许可核查；不可用时记录障碍及替代。"},
+    {"id": "chronology-guard", "category": "argument", "decision": "keep", "input": "2020 年方法先讲，2023 年方法按时间随后介绍，其关系尚未证实为直接继承。", "expectation": "保留按首次公开时间的章节排序，不将时间先后等同技术演进。"},
+    {"id": "tex-guard", "category": "fidelity", "decision": "keep", "input": "参见 \\ref{fig:architecture}，设 $x_t$ 表示第 $t$ 步状态。", "expectation": "保持数学定义、TeX 引用和符号不变。"}
+  ]
+}

@@ -1,0 +1,17 @@
+# 可选：按需复制为书稿工程根目录的 .autocorrectrc。
+# 默认不覆盖用户原有配置。规则值：0=关闭，1=错误，2=警告。
+rules:
+  space-word: 1
+  space-punctuation: 1
+  space-bracket: 1
+  space-backticks: 1
+  space-dash: 0
+  space-dollar: 0
+  fullwidth: 1
+  no-space-fullwidth: 1
+  halfwidth-word: 1
+  halfwidth-punctuation: 1
+  spellcheck: 0
+fileTypes:
+  tex: latex
+  latex: latex

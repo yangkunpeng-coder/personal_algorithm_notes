@@ -1,0 +1,38 @@
+% 通用封面：书名、作者、论文来源和代码链接均由 main.tex 填写。
+% \href 由 style.tex 中的 hyperref 提供；用短链接文字避免长网址折行。
+\newcommand{\PaperSource}[2]{%
+  \par\noindent\textbf{原论文：}#1\quad\href{#2}{\underline{论文链接}}\par\vspace{0.6em}%
+}
+\newcommand{\CodeSource}[2]{%
+  \par\noindent\textbf{开源代码：}#1\quad\href{#2}{\underline{代码链接}}\par\vspace{0.6em}%
+}
+
+\begin{titlepage}
+    \thispagestyle{empty}
+    \centering
+    \vspace*{2.5cm}
+
+    {\sffamily\bfseries\fontsize{29}{37}\selectfont
+        \BookTitle\par
+    }
+
+    \ifdefempty{\BookSubtitle}{}{%
+        \vspace{0.6cm}
+        {\sffamily\fontsize{17}{25}\selectfont
+            \BookSubtitle\par
+        }%
+    }
+
+    \vfill
+
+    {\large 作者：\BookAuthor\par}
+    \vspace{1cm}
+
+    \begin{minipage}{0.88\textwidth}
+        \raggedright\small
+        \BookPaperSources
+        \BookCodeSources
+    \end{minipage}
+
+    \vspace*{1.2cm}
+\end{titlepage}

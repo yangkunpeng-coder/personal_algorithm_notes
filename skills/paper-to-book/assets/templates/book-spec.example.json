@@ -1,0 +1,49 @@
+{
+  "outline_confirmed": false,
+  "slug": "example_book",
+  "title": "【候选书名一】",
+  "subtitle": "",
+  "version": "1.0",
+  "papers": [
+    {
+      "title": "【原论文原标题】",
+      "url": ""
+    }
+  ],
+  "code_sources": [],
+  "chapters": [
+    "【确认后的第一章标题】",
+    "实验设置"
+  ],
+  "include_symbols": false,
+  "include_math_appendix": false,
+  "include_review_index": false,
+  "author": "Yang kunpeng",
+  "experiment_layout": "final_chapter",
+  "title_candidates": [
+    "【候选书名一】",
+    "【候选书名二】",
+    "【候选书名三】"
+  ],
+  "one_paper_per_chapter": false,
+  "chapter_outline": [
+    {
+      "chapter": "【确认后的第一章标题】",
+      "sections": [
+        {
+          "title": "【第一节标题】",
+          "summary": "【核心方法及必要数学关系的简洁大纲；不可写正文】"
+        }
+      ]
+    },
+    {
+      "chapter": "实验设置",
+      "sections": [
+        {
+          "title": "【第一项实验设置】",
+          "summary": "【数据、验证方法、指标、基线，不写实验结果】"
+        }
+      ]
+    }
+  ]
+}

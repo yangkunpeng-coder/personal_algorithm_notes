@@ -1,0 +1,44 @@
+% !TeX program = XeLaTeX
+% ============================================================
+% main.tex - LaTeX 书籍主文件模板
+% 创建新书时，填写书籍信息并按实际大纲增删章节引用。
+% 本文件需与 style.tex、math_macros.tex 及书籍资源放在同一项目根目录。
+% ============================================================
+
+\documentclass[UTF8,11pt,openany,twoside]{ctexbook}
+
+% ---------- 书籍信息：创建新书时填写 ----------
+\newcommand{\BookTitle}{【填写书名】}
+\newcommand{\BookSubtitle}{} % 可选：填写副标题；没有则留空
+\newcommand{\BookAuthor}{Yang kunpeng}
+
+% ---------- 加载通用模板 ----------
+\input{style.tex}
+\input{math_macros.tex}
+
+\begin{document}
+
+% ---------- 前置部分 ----------
+\frontmatter
+
+\input{cover.tex}
+\tableofcontents
+
+% ---------- 正文 ----------
+\mainmatter
+
+% 根据实际书籍大纲增删章节，编号与文件名保持一致。
+\include{chapters/chapter01}
+\include{chapters/chapter02}
+
+% ---------- 后置部分 ----------
+\backmatter
+
+% 如使用 BibTeX，请按模板配置取消注释并选择对应文献样式：
+% \bibliographystyle{plain}
+% \bibliography{references}
+
+% 如使用 biblatex，请按 style.tex 中的配置添加：
+% \printbibliography
+
+\end{document}

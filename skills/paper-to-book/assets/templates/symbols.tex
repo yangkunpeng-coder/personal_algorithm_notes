@@ -1,0 +1,28 @@
+% symbols.tex：可选；只收录重要、反复使用或易混淆的符号。
+% 符号列采用自然宽度 l；含义列 X 自动占用剩余宽度。
+% 不要为简短数学记号固定分配 1/3 页面宽度。
+% 符号列应写短数学式；很长的公式移至正文解释，或另用受控宽度/分行设计。
+\chapter*{符号约定}
+\addcontentsline{toc}{chapter}{符号约定}
+
+\begingroup
+\small
+\begin{xltabular}{\linewidth}{@{}l@{\hspace{1.5em}}>{\RaggedRight\arraybackslash}X@{}}
+\toprule
+\rowcolor{TableHead}
+符号 & 含义 \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{TableHead}
+符号 & 含义 \\
+\midrule
+\endhead
+% 左侧在数学模式中填写 x_t、\vect{x} 等；右侧说明含义，必要时解释维度、单位、范围。
+% 把下面这一行完整替换为真实符号和定义。不要保留空数学单元或占位符。
+\( \) & 【填写符号含义，必要时说明维度或范围】 \\
+% 如：\(B,S_v,S_a\) & 批次大小、视频与动作 token 数目。 \\
+% 多论文同名异义的符号，需在含义中明确所属方法或上下文。
+\bottomrule
+\end{xltabular}
+\endgroup

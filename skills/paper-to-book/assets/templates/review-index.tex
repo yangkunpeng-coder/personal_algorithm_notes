@@ -1,0 +1,17 @@
+% 可选：快速复习入口（不是正文新章，也不是第二份目录）。
+% 仅在确有多个需要直达的关键机制／已核实学习难点时复制本文件。
+% 默认接在目录后，空间足够时与目录同页；不要为了索引人为另起一页。
+% 以下示例必须换成已有真实 \label 的图、公式、表格、Algorithm 或章节。
+\par\Needspace{10\baselineskip}% 保持小标题及短索引在一起；空间不足时自然换页
+% 仅作为 PDF 书签，不在纸面目录里重复占一条。
+\pdfbookmark[0]{快速复习入口}{review:index}
+\noindent{\sffamily\bfseries\fontsize{16}{22}\selectfont 快速复习入口}\par\smallskip
+\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{1.5em}}>{\RaggedRight\arraybackslash}X@{}}
+\toprule
+\rowcolor{TableHead}
+复习主题 & 直达内容 \\
+\midrule
+【填写简短技术名称】 & \hyperref[【填写已存在的标签】]{【填写图、公式或算法的简短说明】} \\
+\bottomrule
+\end{tabularx}
+\par\smallskip

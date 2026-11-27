@@ -1,0 +1,18 @@
+% 普通实验表格：按正文顺序就地排版；当前页能容纳几张完整表格，就连续放几张。
+% [H] 依赖 style.tex 中的 float 宏包，禁止普通浮动体独占整页或跨实验乱序。
+% 当前页剩余空间不足时，整张表自动移到下一页；表格自身超过一页才使用 experiment-longtable.tex。
+% 每个实验替换全部【...】占位符，并使用唯一 tab: 标签；各实验节之间不添加 \newpage / \clearpage / \FloatBarrier。
+\begin{table}[H]
+% 表题必须在表格上方，不置于 \end{tabularx} 之后；左对齐由 style.tex 统一控制。
+\caption{【实验名称】的实验设置}\label{tab:【实验唯一标识】}
+\begin{tabularx}{\linewidth}{@{}p{0.17\linewidth}p{0.25\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+类别 & 名称 & 说明 \\
+\midrule
+测试数据 & 【数据集】 & 【规模、任务及特点】 \\
+测试方法 & 【方法】 & 【验证目标、流程及条件】 \\
+评价指标 & 【指标】 & 【定义及衡量内容】 \\
+对比基线 & 【基线】 & 【方法及对比目的】 \\
+\bottomrule
+\end{tabularx}
+\end{table}

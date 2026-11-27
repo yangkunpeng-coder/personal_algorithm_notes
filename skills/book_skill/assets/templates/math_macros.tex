@@ -1,0 +1,49 @@
+% math_macros.tex — 自然科学与技术书籍通用数学宏
+% 使用：在 main.tex 导言区（\begin{document} 前）\input{math_macros.tex}
+% 只定义跨领域的数学对象、运算和符号；不包含特定论文或模型宏。
+% 不更改正文字体与全局数学字体。
+
+% 依赖（与现有 style.tex 兼容，重复加载不会重复生效）
+\RequirePackage{amsmath,amssymb,mathtools,bm,upgreek}
+
+% 1. 数学对象：粗斜体表示向量、矩阵和张量；区别由数学语义确定。
+\newcommand{\vect}[1]{\bm{#1}}
+\newcommand{\mat}[1]{\bm{#1}}
+\newcommand{\tensor}[1]{\bm{#1}}
+
+% 2. 常见数集
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+
+% 3. 数学常数与微分（正体）
+\newcommand{\econst}{\mathrm{e}}
+\newcommand{\iu}{\mathrm{i}}
+\newcommand{\piconst}{\uppi}
+\newcommand{\dd}{\mathop{}\!\mathrm{d}}
+
+% 4. 成对定界符：\abs{x}、\abs*{\frac{a}{b}}（星号自动调整大小）
+\DeclarePairedDelimiter{\abs}{\lvert}{\rvert}
+\DeclarePairedDelimiter{\norm}{\lVert}{\rVert}
+\DeclarePairedDelimiterX{\inner}[2]{\langle}{\rangle}{#1,\,#2}
+\DeclarePairedDelimiter{\floor}{\lfloor}{\rfloor}
+\DeclarePairedDelimiter{\ceil}{\lceil}{\rceil}
+
+% 5. 线性代数
+\newcommand{\trans}{^{\mathsf{T}}}
+\newcommand{\herm}{^{\mathsf{H}}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\diag}{diag}
+
+% 6. 概率与统计
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+
+% 7. 最优化
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}

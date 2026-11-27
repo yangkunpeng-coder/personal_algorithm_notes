@@ -1,0 +1,77 @@
+% !TeX program = XeLaTeX
+% main.tex：创建新书时填写书籍信息、论文与代码来源及章节引用；不要修改 Skill 原始模板。
+\documentclass[UTF8,11pt,openany,twoside,fontset=fandol]{ctexbook}
+
+% 书籍信息
+\newcommand{\BookTitle}{【填写书名】}
+\newcommand{\BookSubtitle}{} % 无副标题则留空
+\newcommand{\BookAuthor}{Yang kunpeng}
+\newcommand{\BookShortTitle}{\BookTitle}
+\newcommand{\BookSubject}{\BookSubtitle}
+
+% 原论文信息：每篇论文必须填写一条，保留原标题和真实链接。
+% 未填写任何 PaperSource 时，文档会停止编译；交付前还须逐条检查标题和 URL。
+\newcommand{\BookPaperSources}{%
+  % 必填：取消下一行注释并填写；多篇论文时重复添加。
+  % \PaperSource{【原论文标题】}{【论文链接】}%
+}
+% 官方开源代码（可选）：没有官方 GitHub 仓库则保持为空。
+\newcommand{\BookCodeSources}{%
+  % \CodeSource{【仓库名称】}{【GitHub 链接】}%
+}
+
+% 通用模板
+\input{style.tex}
+\input{math_macros.tex}
+
+% 默认算法：algorithm + algpseudocode，支持 algorithm/algorithmic 环境。
+% 默认参考文献：BibTeX + unsrt，references.bib 存在时自动输出。
+% 特殊论文需其他算法包或 biblatex 时，在项目根目录建立可选 book-config.tex，
+% 重定义下列对应钩子；不要修改通用 style.tex 和 math_macros.tex。
+\newcommand{\BookAlgorithmSetup}{%
+  \usepackage{algorithm}%
+  \usepackage{algpseudocode}%
+}
+\newcommand{\BookBibliography}{%
+  \IfFileExists{references.bib}{%
+    \bibliographystyle{unsrt}%
+    \bibliography{references}%
+  }{}%
+}
+\IfFileExists{book-config.tex}{\input{book-config.tex}}{}
+\BookAlgorithmSetup
+
+% 防止遗漏全部原论文来源；各条标题、URL 及论文数量仍需人工核实。
+\AtBeginDocument{%
+  \ifdefempty{\BookPaperSources}{%
+    \PackageError{paper-to-book}{Missing original paper sources}{Fill BookPaperSources with at least one uncommented PaperSource entry in main.tex.}%
+  }{}%
+}
+
+\begin{document}
+\frontmatter
+\input{cover.tex}
+\tableofcontents
+% 可选：短的可点击快速复习索引，仅在确有需要时加入，不重复目录或正文。
+\IfFileExists{review-index.tex}{\input{review-index.tex}}{}
+% 可选：全书重要数学符号，正文之前展示。
+\IfFileExists{symbols.tex}{\input{symbols.tex}}{}
+
+% 正文紧接前置内容的下一页；避免双面排版强制插入空白页。
+\let\BookSavedClearDoublePage\cleardoublepage
+\let\cleardoublepage\clearpage
+\mainmatter
+\let\cleardoublepage\BookSavedClearDoublePage
+% 根据确认的大纲增删章节（不得引用不存在的文件）。
+\include{chapters/chapter01}
+\include{chapters/chapter02}
+
+% 可选：实验设置仍为正文最后一章；数学附录置于其后。
+\IfFileExists{math-appendix.tex}{%
+  \appendix
+  \input{math-appendix.tex}%
+}{}
+
+\backmatter
+\BookBibliography
+\end{document}

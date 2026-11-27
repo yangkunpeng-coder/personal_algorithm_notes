@@ -1,0 +1,20 @@
+% !TeX program = XeLaTeX
+\documentclass[UTF8,a4paper,11pt,fontset=fandol]{ctexart}
+\input{style.tex}
+\input{math_macros.tex}
+
+\newcommand{\ReportTitle}{$title$}
+\newcommand{\ReportVersion}{$if(version)$版本 $version$$endif$}
+\newcommand{\ReportByline}{$for(author)$$author$$sep$、$endfor$$if(date)$$if(author)$\quad$endif$$date$$endif$}
+\hypersetup{pdftitle={\ReportTitle}$if(author)$,pdfauthor={$for(author)$$author$$sep$、$endfor$}$endif$}
+$if(no_links)$
+\hypersetup{bookmarksdepth=-1}
+$endif$
+
+\begin{document}
+\ReportMasthead
+\input{content.tex}
+$if(has_sources)$
+\input{sources.tex}
+$endif$
+\end{document}
