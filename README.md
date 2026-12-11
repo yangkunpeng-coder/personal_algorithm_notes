@@ -12,6 +12,13 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
 
 </div>
 
+<p align="center">
+  <img src="assets/readme-tables/zh-01.svg" alt="笔记概览" />
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 <table align="center">
   <tbody>
     <tr>
@@ -22,6 +29,8 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
     </tr>
   </tbody>
 </table>
+
+</details>
 
 <sub>数量按当前目录中的笔记文件与 Skill 统计；跨目录收录的同一主题笔记按所在目录分别计数，不代表独立论文篇数。</sub>
 
@@ -39,6 +48,13 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
 ## 算法与技术笔记
 
 围绕基础理论、数学原理与技术方法组织。点击标题可阅读对应 PDF。
+
+<p align="center">
+  <img src="assets/readme-tables/zh-02.svg" alt="算法与技术笔记" />
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 <table>
   <thead>
@@ -73,6 +89,8 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
   </tbody>
 </table>
 
+</details>
+
 ### LiDAR 专题内容
 
 这份专题资料以激光测量链路为起点，逐步延伸到三维几何、点云感知与多传感器系统。全书分为四篇：
@@ -87,6 +105,13 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
 ## 论文阅读笔记
 
 [打开论文阅读目录](./read_robot_paper/)，按研究方向查阅专题资料。分类用于阅读导航；部分论文可能涉及多个研究方向。
+
+<p align="center">
+  <img src="assets/readme-tables/zh-03.svg" alt="论文阅读笔记" />
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 <table>
   <thead>
@@ -113,9 +138,18 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
   </tbody>
 </table>
 
+</details>
+
 ## 企业技术路线
 
 从企业及系列模型的角度组织技术研究笔记，与单篇论文阅读形成互补。
+
+<p align="center">
+  <img src="assets/readme-tables/zh-04.svg" alt="企业技术路线" />
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 <table>
   <thead>
@@ -133,9 +167,18 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
   </tbody>
 </table>
 
+</details>
+
 ## AI Skills
 
 学习与技术写作过程中沉淀的可复用工作流程。通过 Markdown 指令、LaTeX 模板及配套工具，辅助知识整理、内容审校与文档生成。
+
+<p align="center">
+  <img src="assets/readme-tables/zh-05.svg" alt="AI Skills" />
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 <table>
   <thead>
@@ -159,6 +202,8 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
     </tr>
   </tbody>
 </table>
+
+</details>
 
 Paper to Book 还包含配套模板、Python 脚本、参考规范与测试。具体工作流程、环境要求和交付约束请见各 Skill 的说明。
 
