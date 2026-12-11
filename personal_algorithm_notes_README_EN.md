@@ -4,7 +4,7 @@
 
 **Personal Technical Notes on Robotics and Artificial Intelligence**
 
-Robotics · Generative Models · Reinforcement Learning · VLA · LLM · Agents
+Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perception · VLA · LLM · Agents
 
 [简体中文](./README.md) | **English**
 
@@ -15,7 +15,7 @@ Robotics · Generative Models · Reinforcement Learning · VLA · LLM · Agents
 <table align="center">
   <tbody>
     <tr>
-      <td align="center" width="25%"><h2>6</h2><strong>Algorithm &amp; Technical Notes</strong></td>
+      <td align="center" width="25%"><h2>7</h2><strong>Algorithm &amp; Technical Notes</strong></td>
       <td align="center" width="25%"><h2>17</h2><strong>Paper Reading Notes</strong></td>
       <td align="center" width="25%"><h2>2</h2><strong>Company Roadmaps</strong></td>
       <td align="center" width="25%"><h2>3</h2><strong>AI Skills</strong></td>
@@ -23,37 +23,70 @@ Robotics · Generative Models · Reinforcement Learning · VLA · LLM · Agents
   </tbody>
 </table>
 
-<sub>Counts reflect note files and skills in their respective directories, not the number of distinct papers. A note appearing in multiple directories is counted in each.</sub>
+<sub>Counts reflect note files and skills in their respective directories. A topic appearing in multiple directories is counted in each; the figures do not represent distinct paper counts.</sub>
 
 ## About
 
-This repository is a growing personal technical knowledge base for algorithm study, paper reading, mathematical derivations, and technical practice in robotics and artificial intelligence. Its main areas include generative modeling, reinforcement learning, robot learning, vision-language-action (VLA) models, large language models, and agent systems.
+This repository is a growing personal knowledge base for algorithm study, paper reading, mathematical derivations, and technical practice in robotics and artificial intelligence. Its contents are organized into four collections:
 
-My study materials include public courses from MIT and Stanford, academic papers, technical books, and related code. I study core methods through coursework, handwritten mathematical derivations, code execution and analysis, and technical discussion. I then use AI to help organize the material and personally review and revise the resulting notes.
+- **Algorithm &amp; Technical Notes** — foundational concepts, core algorithms, and system-level methods.
+- **Paper Reading Notes** — research papers organized by topic, with notes on methods, technical ideas, and personal understanding.
+- **Company Technology Roadmaps** — technical studies of robotics companies and representative model families.
+- **AI Skills** — reusable workflows for paper study, technical book writing, and report generation.
 
-In addition to algorithm and paper notes, the repository includes studies of robotics companies' technology roadmaps and AI skills for paper study, technical book writing, and report generation.
+Study materials include public courses from MIT and Stanford, academic papers, technical books, and related code. Notes are developed through coursework, mathematical derivations, code analysis, and technical discussion, then personally reviewed and revised. AI is used to assist with organization, not to replace verification against original sources.
 
-## Algorithm & Technical Notes
+## Algorithm &amp; Technical Notes
 
-Organized around foundational theory, mathematical principles, and technical methods. Select a note to open its PDF.
+Organized around foundational theory, mathematical principles, and technical methods. Select a title to open its PDF.
 
 <table>
   <thead>
     <tr><th align="left">Research Area</th><th align="left">Study Notes</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="3" valign="middle"><strong>Generative Modeling</strong></td><td><a href="./score%20matching.pdf">Score Matching</a></td></tr>
+    <tr>
+      <td rowspan="3" valign="middle"><strong>Generative Modeling</strong></td>
+      <td><a href="./score%20matching.pdf">Score Matching</a></td>
+    </tr>
     <tr><td><a href="./flow%20matching.pdf">Flow Matching</a></td></tr>
     <tr><td><a href="./meanflow_matching.pdf">MeanFlow</a></td></tr>
-    <tr><td align="left" valign="middle"><strong>Reinforcement Learning</strong></td><td align="left" valign="middle"><a href="./policy%20based%20RL.pdf">Policy-Based RL</a></td></tr>
-    <tr><td align="left" valign="middle"><strong>Large Language Models</strong></td><td align="left" valign="middle"><a href="./LLM%20learn.pdf">LLM</a></td></tr>
-    <tr><td align="left" valign="middle"><strong>Agent Systems</strong></td><td align="left" valign="middle"><a href="./self_evolving_agents.pdf">Self-Evolving Agents</a></td></tr>
+    <tr>
+      <td valign="middle"><strong>Reinforcement Learning</strong></td>
+      <td><a href="./policy%20based%20RL.pdf">Policy-Based RL</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><strong>Large Language Models</strong></td>
+      <td><a href="./LLM%20learn.pdf">LLM</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><strong>Agent Systems</strong></td>
+      <td><a href="./self_evolving_agents.pdf">Self-Evolving Agents</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><strong>LiDAR &amp; 3D Perception</strong></td>
+      <td>
+        <a href="./LiDAR%20Principles%20And%203D%20Perception%20Algorithms.pdf">LiDAR Principles and 3D Perception Algorithms</a><br>
+        <sub>153 pages · 14 chapters · From laser measurement, scanning, and spatial geometry to point-cloud processing, SLAM, and sensor fusion</sub>
+      </td>
+    </tr>
   </tbody>
 </table>
 
+### LiDAR Study Guide
+
+This volume starts with the laser measurement pipeline and progresses toward 3D geometry, point-cloud perception, and multi-sensor systems. It is organized into four parts:
+
+1. **LiDAR Physics and Measurement Fundamentals** — laser and optics fundamentals, ranging principles, return characteristics, signal processing, and measurement degradation.
+2. **LiDAR Scanning and 3D Geometry** — scanning mechanisms, coordinate frames and spatial transformations, laser-beam modeling, and point-cloud generation.
+3. **3D Point-Cloud Processing and Intelligent Perception** — geometric point-cloud processing, registration and 3D reconstruction, and deep learning for point clouds.
+4. **LiDAR SLAM and Multi-Sensor Fusion** — state estimation, nonlinear optimization, LiDAR SLAM, spatiotemporal calibration, motion compensation, and sensor fusion.
+
+The PDF also includes an appendix on ray–geometry intersection and a bibliography. Refer to the PDF's table of contents for the complete chapter and page listing.
+
 ## Paper Reading Notes
 
-The [paper reading collection](./read_robot_paper/) is grouped by research area to support topic-based study and review. Categories are for navigation; some studies span multiple areas.
+Browse the [paper reading collection](./read_robot_paper/), organized by research area for topic-based study and review. Categories are for navigation; some papers may span multiple areas.
 
 <table>
   <thead>
@@ -75,8 +108,8 @@ The [paper reading collection](./read_robot_paper/) is grouped by research area 
     <tr><td><a href="./read_robot_paper/openwam_modular_pretraining.pdf">OpenWAM: Modular Pretraining</a></td></tr>
     <tr><td rowspan="2" valign="middle"><strong>Tactile Perception &amp; Robotic Manipulation</strong></td><td><a href="./read_robot_paper/Tactile-VLA.pdf">Tactile-VLA</a></td></tr>
     <tr><td><a href="./read_robot_paper/touch_guide.pdf">Touch Guide</a></td></tr>
-    <tr><td align="left" valign="middle"><strong>Agent Memory</strong></td><td align="left" valign="middle"><a href="./read_robot_paper/agent_memory_papers.pdf">Agent Memory Papers</a></td></tr>
-    <tr><td align="left" valign="middle"><strong>Other Learning Methods &amp; Loss Functions</strong></td><td align="left" valign="middle"><a href="./read_robot_paper/dispersive_loss.pdf">Dispersive Loss</a></td></tr>
+    <tr><td><strong>Agent Memory</strong></td><td><a href="./read_robot_paper/agent_memory_papers.pdf">Agent Memory Papers</a></td></tr>
+    <tr><td><strong>Other Learning Methods &amp; Loss Functions</strong></td><td><a href="./read_robot_paper/dispersive_loss.pdf">Dispersive Loss</a></td></tr>
   </tbody>
 </table>
 
@@ -89,46 +122,65 @@ Technical notes organized around companies and model families, complementing ind
     <tr><th align="left">Company</th><th align="left">Technical Notes</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left" valign="middle"><a href="./company_technical_roadmap/Figure%20AI/">Figure AI</a></td><td align="left" valign="middle"><a href="./company_technical_roadmap/Figure%20AI/figure_ai_helix.pdf">Helix</a></td></tr>
-    <tr><td align="left" valign="middle"><a href="./company_technical_roadmap/Physical%20Intelligence/">Physical Intelligence</a></td><td align="left" valign="middle"><a href="./company_technical_roadmap/Physical%20Intelligence/pi_series_pi0-pi0.5-pi0.6star-pi0.7.pdf">π Model Series: π₀ / π₀.₅ / π₀.₆* / π₀.₇</a></td></tr>
+    <tr>
+      <td><a href="./company_technical_roadmap/Figure%20AI/">Figure AI</a></td>
+      <td><a href="./company_technical_roadmap/Figure%20AI/figure_ai_helix.pdf">Helix Technical Study</a></td>
+    </tr>
+    <tr>
+      <td><a href="./company_technical_roadmap/Physical%20Intelligence/">Physical Intelligence</a></td>
+      <td><a href="./company_technical_roadmap/Physical%20Intelligence/pi_series_pi0-pi0.5-pi0.6star-pi0.7.pdf">π Model Series: π₀ / π₀.₅ / π₀.₆* / π₀.₇</a></td>
+    </tr>
   </tbody>
 </table>
 
 ## AI Skills
 
-Reusable workflows developed for learning and technical writing. Markdown instructions, LaTeX templates, and accompanying tools support knowledge organization, review, and document production.
+Reusable workflows developed for learning and technical writing. Markdown instructions, LaTeX templates, and supporting tools help with knowledge organization, content review, and document production.
 
 <table>
   <thead>
     <tr><th align="left">Skill</th><th align="left">Purpose</th><th align="left">Resources</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left" valign="middle"><strong>Paper to Book</strong></td><td align="left" valign="middle">Organize one or more related papers into a Chinese-language LaTeX technical study book, with source verification, formula audits, technical review, Chinese editing, compilation, and delivery.</td><td align="left" valign="middle"><a href="./skills/paper-to-book/">Directory</a><br><a href="./skills/paper-to-book/SKILL.md">Instructions</a></td></tr>
-    <tr><td align="left" valign="middle"><strong>Report to LaTeX</strong></td><td align="left" valign="middle">Convert Markdown technical reports into standalone LaTeX projects while preserving formulas, figures, tables, and sources, with optional PDF or Word export.</td><td align="left" valign="middle"><a href="./skills/report-to-latex/">Directory</a><br><a href="./skills/report-to-latex/SKILL.md">Instructions</a></td></tr>
-    <tr><td align="left" valign="middle"><strong>Book Skill</strong></td><td align="left" valign="middle">General-purpose electronic book writing, study material organization, and revision of existing LaTeX manuscripts.</td><td align="left" valign="middle"><a href="./skills/book_skill/">Directory</a><br><a href="./skills/book_skill/SKILL.md">Instructions</a></td></tr>
+    <tr>
+      <td><strong>Paper to Book</strong></td>
+      <td>Turn one or more related papers into a Chinese-language LaTeX technical study book, including source verification, formula audits, technical review, Chinese editing, compilation, and delivery.</td>
+      <td><a href="./skills/paper-to-book/">Directory</a> · <a href="./skills/paper-to-book/SKILL.md">Instructions</a></td>
+    </tr>
+    <tr>
+      <td><strong>Report to LaTeX</strong></td>
+      <td>Convert Markdown technical reports into standalone LaTeX projects while preserving formulas, figures, tables, and sources, with optional PDF or Word export.</td>
+      <td><a href="./skills/report-to-latex/">Directory</a> · <a href="./skills/report-to-latex/SKILL.md">Instructions</a></td>
+    </tr>
+    <tr>
+      <td><strong>Book Skill</strong></td>
+      <td>General-purpose electronic book writing, study material organization, and revision of existing LaTeX manuscripts.</td>
+      <td><a href="./skills/book_skill/">Directory</a> · <a href="./skills/book_skill/SKILL.md">Instructions</a></td>
+    </tr>
   </tbody>
 </table>
 
-Paper to Book includes a more extensive technical study book workflow, supporting templates, Python scripts, and tests. See each skill's instructions for its workflow, environment requirements, and delivery constraints.
+Paper to Book also includes supporting templates, Python scripts, reference guidelines, and tests. See each skill's instructions for its workflow, environment requirements, and delivery constraints.
 
 ## Repository Structure
 
-```text
+\`\`\`text
 personal_algorithm_notes/
-├── *.pdf                       # Algorithm and technical study notes
-├── read_robot_paper/            # Paper reading notes
-├── company_technical_roadmap/   # Company technology studies
+├── LiDAR Principles And 3D Perception Algorithms.pdf
+├── *.pdf                         # Other algorithm and technical study notes
+├── read_robot_paper/              # Paper reading notes
+├── company_technical_roadmap/     # Company technology studies
 │   ├── Figure AI/
 │   └── Physical Intelligence/
-├── skills/                     # AI-assisted learning and writing
+├── skills/                        # AI-assisted learning and technical writing
 │   ├── book_skill/
 │   ├── paper-to-book/
 │   └── report-to-latex/
 ├── README.md
 └── personal_algorithm_notes_README_EN.md
-```
+\`\`\`
 
-## Learning Approach & Notes
+## Learning Approach &amp; Notes
 
 The emphasis is on understanding core algorithms, mathematical principles, and technical implementations rather than merely collecting materials. These notes document my learning process and support long-term review, reducing the time spent revisiting sources, concepts, and derivations.
 
