@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="264" viewBox="0 0 920 264" role="img" aria-labelledby="t d">
+<title id="t">AI Skills</title>
+<desc id="d">Skill. Purpose. Resources. Paper to Book; Turn one or more related papers into a Chinese-language LaTeX technical study book, including source verification, formula audits, technical review, Chinese editing, compilation, and delivery.; Directory · Instructions. Report to LaTeX; Convert Markdown technical reports into standalone LaTeX projects while preserving formulas, figures, tables, and sources, with optional PDF or Word export.; Directory · Instructions. Book Skill; General-purpose electronic book writing, study material organization, and revision of existing LaTeX manuscripts.; Directory · Instructions</desc>
+<line x1="0" y1="5" x2="920" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="920" height="36" fill="#f1f3f5"/>
+<text x="12" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Skill</text>
+<text x="187" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Purpose</text>
+<text x="717" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Resources</text>
+<line x1="0" y1="42" x2="920" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12" y="82.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Paper to Book</text>
+<text x="187" y="64.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Turn one or more related papers into a Chinese-language LaTeX technical</text>
+<text x="187" y="82.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">study book, including source verification, formula audits, technical</text>
+<text x="187" y="100.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">review, Chinese editing, compilation, and delivery.</text>
+<text x="717" y="82.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Directory · Instructions</text>
+<line x1="0" y1="120" x2="920" y2="120" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12" y="160.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Report to LaTeX</text>
+<text x="187" y="142.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Convert Markdown technical reports into standalone LaTeX projects while</text>
+<text x="187" y="160.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">preserving formulas, figures, tables, and sources, with optional PDF or</text>
+<text x="187" y="178.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Word export.</text>
+<text x="717" y="160.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Directory · Instructions</text>
+<line x1="0" y1="198" x2="920" y2="198" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12" y="229.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Book Skill</text>
+<text x="187" y="220.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">General-purpose electronic book writing, study material organization,</text>
+<text x="187" y="238.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">and revision of existing LaTeX manuscripts.</text>
+<text x="717" y="229.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Directory · Instructions</text>
+<line x1="0" y1="258" x2="920" y2="258" stroke="#d7dadd" stroke-width="0.7"/>
+</svg>

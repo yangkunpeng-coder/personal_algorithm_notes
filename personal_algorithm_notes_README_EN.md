@@ -12,6 +12,13 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
 
 </div>
 
+<p align="center">
+  <img src="assets/readme-tables/en-01.svg" alt="Repository Overview" />
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 <table align="center">
   <tbody>
     <tr>
@@ -22,6 +29,8 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
     </tr>
   </tbody>
 </table>
+
+</details>
 
 <sub>Counts reflect note files and skills in their respective directories. A topic appearing in multiple directories is counted in each; the figures do not represent distinct paper counts.</sub>
 
@@ -39,6 +48,13 @@ Study materials include public courses from MIT and Stanford, academic papers, t
 ## Algorithm &amp; Technical Notes
 
 Organized around foundational theory, mathematical principles, and technical methods. Select a title to open its PDF.
+
+<p align="center">
+  <img src="assets/readme-tables/en-02.svg" alt="Algorithm & Technical Notes" />
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 <table>
   <thead>
@@ -73,6 +89,8 @@ Organized around foundational theory, mathematical principles, and technical met
   </tbody>
 </table>
 
+</details>
+
 ### LiDAR Study Guide
 
 This volume starts with the laser measurement pipeline and progresses toward 3D geometry, point-cloud perception, and multi-sensor systems. It is organized into four parts:
@@ -87,6 +105,13 @@ The PDF also includes an appendix on ray–geometry intersection and a bibliogra
 ## Paper Reading Notes
 
 Browse the [paper reading collection](./read_robot_paper/), organized by research area for topic-based study and review. Categories are for navigation; some papers may span multiple areas.
+
+<p align="center">
+  <img src="assets/readme-tables/en-03.svg" alt="Paper Reading Notes" />
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 <table>
   <thead>
@@ -113,9 +138,18 @@ Browse the [paper reading collection](./read_robot_paper/), organized by researc
   </tbody>
 </table>
 
+</details>
+
 ## Company Technology Roadmaps
 
 Technical notes organized around companies and model families, complementing individual paper studies.
+
+<p align="center">
+  <img src="assets/readme-tables/en-04.svg" alt="Company Technology Roadmaps" />
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 <table>
   <thead>
@@ -133,9 +167,18 @@ Technical notes organized around companies and model families, complementing ind
   </tbody>
 </table>
 
+</details>
+
 ## AI Skills
 
 Reusable workflows developed for learning and technical writing. Markdown instructions, LaTeX templates, and supporting tools help with knowledge organization, content review, and document production.
+
+<p align="center">
+  <img src="assets/readme-tables/en-05.svg" alt="AI Skills" />
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 <table>
   <thead>
@@ -159,6 +202,8 @@ Reusable workflows developed for learning and technical writing. Markdown instru
     </tr>
   </tbody>
 </table>
+
+</details>
 
 Paper to Book also includes supporting templates, Python scripts, reference guidelines, and tests. See each skill's instructions for its workflow, environment requirements, and delivery constraints.
 
