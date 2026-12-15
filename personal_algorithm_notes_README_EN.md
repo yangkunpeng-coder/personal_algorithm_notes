@@ -23,7 +23,7 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
   <tbody>
     <tr>
       <td align="center" width="25%"><h2>7</h2><strong>Algorithm &amp; Technical Notes</strong></td>
-      <td align="center" width="25%"><h2>17</h2><strong>Paper Reading Notes</strong></td>
+      <td align="center" width="25%"><h2>18</h2><strong>Paper Reading Notes</strong></td>
       <td align="center" width="25%"><h2>2</h2><strong>Company Roadmaps</strong></td>
       <td align="center" width="25%"><h2>3</h2><strong>AI Skills</strong></td>
     </tr>
@@ -133,7 +133,8 @@ Browse the [paper reading collection](./read_robot_paper/), organized by researc
     <tr><td><a href="./read_robot_paper/openwam_modular_pretraining.pdf">OpenWAM: Modular Pretraining</a></td></tr>
     <tr><td rowspan="2" valign="middle"><strong>Tactile Perception &amp; Robotic Manipulation</strong></td><td><a href="./read_robot_paper/Tactile-VLA.pdf">Tactile-VLA</a></td></tr>
     <tr><td><a href="./read_robot_paper/touch_guide.pdf">Touch Guide</a></td></tr>
-    <tr><td><strong>Agent Memory</strong></td><td><a href="./read_robot_paper/agent_memory_papers.pdf">Agent Memory Papers</a></td></tr>
+    <tr><td rowspan="2" valign="middle"><strong>Agent Systems</strong></td><td><a href="./read_robot_paper/agent_memory_papers.pdf">Agent Memory Papers</a></td></tr>
+    <tr><td><a href="./read_robot_paper/robot_use_agent.pdf">Robot Use Agent</a></td></tr>
     <tr><td><strong>Other Learning Methods &amp; Loss Functions</strong></td><td><a href="./read_robot_paper/dispersive_loss.pdf">Dispersive Loss</a></td></tr>
   </tbody>
 </table>
@@ -209,21 +210,26 @@ Paper to Book also includes supporting templates, Python scripts, reference guid
 
 ## Repository Structure
 
-\`\`\`text
+```text
 personal_algorithm_notes/
 ├── LiDAR Principles And 3D Perception Algorithms.pdf
 ├── *.pdf                         # Other algorithm and technical study notes
 ├── read_robot_paper/              # Paper reading notes
+│   ├── ACT.pdf
+│   ├── ...
+│   └── robot_use_agent.pdf
 ├── company_technical_roadmap/     # Company technology studies
 │   ├── Figure AI/
 │   └── Physical Intelligence/
+├── assets/
+│   └── readme-tables/             # SVG tables for both README languages
 ├── skills/                        # AI-assisted learning and technical writing
 │   ├── book_skill/
 │   ├── paper-to-book/
 │   └── report-to-latex/
 ├── README.md
 └── personal_algorithm_notes_README_EN.md
-\`\`\`
+```
 
 ## Learning Approach &amp; Notes
 

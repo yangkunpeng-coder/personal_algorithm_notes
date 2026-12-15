@@ -23,7 +23,7 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
   <tbody>
     <tr>
       <td align="center" width="25%"><h2>7</h2><strong>算法与技术笔记</strong></td>
-      <td align="center" width="25%"><h2>17</h2><strong>论文阅读笔记</strong></td>
+      <td align="center" width="25%"><h2>18</h2><strong>论文阅读笔记</strong></td>
       <td align="center" width="25%"><h2>2</h2><strong>企业技术路线</strong></td>
       <td align="center" width="25%"><h2>3</h2><strong>AI Skills</strong></td>
     </tr>
@@ -133,7 +133,8 @@ Robotics · Generative Models · Reinforcement Learning · LiDAR · 3D Perceptio
     <tr><td><a href="./read_robot_paper/openwam_modular_pretraining.pdf">OpenWAM: Modular Pretraining</a></td></tr>
     <tr><td rowspan="2" valign="middle"><strong>触觉感知与机器人操作</strong></td><td><a href="./read_robot_paper/Tactile-VLA.pdf">Tactile-VLA</a></td></tr>
     <tr><td><a href="./read_robot_paper/touch_guide.pdf">Touch Guide</a></td></tr>
-    <tr><td><strong>智能体记忆</strong></td><td><a href="./read_robot_paper/agent_memory_papers.pdf">Agent Memory Papers</a></td></tr>
+    <tr><td rowspan="2" valign="middle"><strong>智能体系统</strong></td><td><a href="./read_robot_paper/agent_memory_papers.pdf">Agent Memory Papers</a></td></tr>
+    <tr><td><a href="./read_robot_paper/robot_use_agent.pdf">Robot Use Agent</a></td></tr>
     <tr><td><strong>其他学习方法与损失函数</strong></td><td><a href="./read_robot_paper/dispersive_loss.pdf">Dispersive Loss</a></td></tr>
   </tbody>
 </table>
@@ -209,21 +210,26 @@ Paper to Book 还包含配套模板、Python 脚本、参考规范与测试。�
 
 ## 仓库结构
 
-\`\`\`text
+```text
 personal_algorithm_notes/
 ├── LiDAR Principles And 3D Perception Algorithms.pdf
 ├── *.pdf                         # 其他算法与技术学习笔记
 ├── read_robot_paper/              # 论文阅读笔记
+│   ├── ACT.pdf
+│   ├── ...
+│   └── robot_use_agent.pdf
 ├── company_technical_roadmap/     # 企业技术路线研究
 │   ├── Figure AI/
 │   └── Physical Intelligence/
+├── assets/
+│   └── readme-tables/             # 中英文 README 表格 SVG
 ├── skills/                        # AI 辅助学习与技术写作
 │   ├── book_skill/
 │   ├── paper-to-book/
 │   └── report-to-latex/
 ├── README.md
 └── personal_algorithm_notes_README_EN.md
-\`\`\`
+```
 
 ## 学习方法与说明
 
