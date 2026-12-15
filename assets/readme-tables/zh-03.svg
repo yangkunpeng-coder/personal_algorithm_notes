@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="762" viewBox="0 0 760 762" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="804" viewBox="0 0 760 804" role="img" aria-labelledby="t d">
 <title id="t">论文阅读笔记</title>
-<desc id="d">研究方向. 论文阅读笔记. ; ACT. ; MimicPlay. ; GR00T N1. ; OpenVLA / OpenVLA-OFT. ; GuidedVLA. ; π 系列模型. ; DPPO. ; SimpleVLA-RL. ; RLinf-VLA. ; π-RL. ; Cosmos Policy. ; DreamZero. ; OpenWAM: Modular Pretraining. ; Tactile-VLA. ; Touch Guide. ; Agent Memory Papers. ; Dispersive Loss</desc>
+<desc id="d">研究方向. 论文阅读笔记. 机器人模仿学习. ACT. MimicPlay. VLA 与机器人基础模型. GR00T N1. OpenVLA / OpenVLA-OFT. GuidedVLA. π 系列模型. 机器人策略强化学习. DPPO. SimpleVLA-RL. RLinf-VLA. π-RL. 世界模型与生成式策略. Cosmos Policy. DreamZero. OpenWAM: Modular Pretraining. 触觉感知与机器人操作. Tactile-VLA. Touch Guide. 智能体系统. Agent Memory Papers. Robot Use Agent. 其他学习方法与损失函数. Dispersive Loss</desc>
 <line x1="0" y1="5" x2="760" y2="5" stroke="#555b61" stroke-width="1.5"/>
 <rect x="0" y="6" width="760" height="36" fill="#f1f3f5"/>
 <text x="12" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">研究方向</text>
@@ -41,10 +41,12 @@
 <line x1="0" y1="630" x2="760" y2="630" stroke="#d7dadd" stroke-width="0.7"/>
 <text x="292" y="652.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Touch Guide</text>
 <line x1="0" y1="672" x2="760" y2="672" stroke="#d7dadd" stroke-width="0.7"/>
-<text x="12" y="694.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">智能体记忆</text>
+<text x="12" y="715.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">智能体系统</text>
 <text x="292" y="694.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Agent Memory Papers</text>
 <line x1="0" y1="714" x2="760" y2="714" stroke="#d7dadd" stroke-width="0.7"/>
-<text x="12" y="736.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">其他学习方法与损失函数</text>
-<text x="292" y="736.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Dispersive Loss</text>
+<text x="292" y="736.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Robot Use Agent</text>
 <line x1="0" y1="756" x2="760" y2="756" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12" y="778.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">其他学习方法与损失函数</text>
+<text x="292" y="778.5" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Dispersive Loss</text>
+<line x1="0" y1="798" x2="760" y2="798" stroke="#d7dadd" stroke-width="0.7"/>
 </svg>
